@@ -1,0 +1,10 @@
+* [https://mcpservers.org/claude-skills/anthropic/docx](https://mcpservers.org/claude-skills/anthropic/docx)
+* [https://mcpservers.org/claude-skills/figma/create-design-system-rules](https://mcpservers.org/claude-skills/figma/create-design-system-rules)
+* [https://skillsmp.com/skills/brobertsaz-claude-os-templates-skills-initialize-project-skill-md](https://skillsmp.com/skills/brobertsaz-claude-os-templates-skills-initialize-project-skill-md)
+* [https://skillsmp.com/skills/daothihuong2111-codeh-cli-claude-skills-documentation-skill-md](https://skillsmp.com/skills/daothihuong2111-codeh-cli-claude-skills-documentation-skill-md)
+* [https://skillsmp.com/skills/langfuse-langfuse-claude-skills-skill-developer-skill-md](https://skillsmp.com/skills/langfuse-langfuse-claude-skills-skill-developer-skill-md)
+* [https://smithery.ai/skills/Lucasdoreac/documentation-updater](https://smithery.ai/skills/Lucasdoreac/documentation-updater)
+* [https://smithery.ai/skills/diegoeis/product-spec-kit](https://smithery.ai/skills/diegoeis/product-spec-kit)
+* [https://smithery.ai/skills/kehwar/document-review-expert](https://smithery.ai/skills/kehwar/document-review-expert)
+* [https://smithery.ai/skills/timkhoury/rule-writer](https://smithery.ai/skills/timkhoury/rule-writer)
+  CHECK: Do these 9 links match what you expected (no extras, none missing)?
